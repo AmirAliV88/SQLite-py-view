@@ -1,0 +1,33 @@
+#<< Windows
+desktop.ini
+.vscode
+
+#<< Debugs and Tests
+Debug/
+Debugs/
+debug/
+debugs/
+Test/
+Tests/
+test.*
+
+#<< enviroments
+.env
+.venv
+venv/
+env/
+
+#<< python compiling cache fles
+__pycache__/
+
+.TODO
+.todo
+
+#<< Library Runtime files
+.earth
+.physic
+.pyreal
+.space
+
+
+
