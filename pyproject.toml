@@ -26,7 +26,7 @@ package-dir = { ""="src" }
 include-package-data = true
 [tool.setuptools.packages.find]
 where = ["src"]
-include = ["SQLite-py-view*"]
+include = ["SQLite_py_view*"]
 
 
 
