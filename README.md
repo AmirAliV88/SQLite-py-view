@@ -54,6 +54,18 @@ Replaces:
 
 > اگر کل جدول به علاوه ی عددی بشه تمام ریکورد های عددی به علاوه ی همون عدد میشن که برای اپدیت خیلی مناسبه اما باید توجه کرد که روی همه ی اعداد رخ میده.
 
+---
+
+## Install & Use it
+```bash
+pip install git+https://github.com/AmirAliV88/SQLite-py-view.git
+```
+
+and Import it in your code
+```py
+import SQLite_py_view
+```
+
 <br><br><br><br>
 
 ###### Powered By A∞
