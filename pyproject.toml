@@ -13,7 +13,7 @@ license = "MIT"
 authors = [ { name="AV10010101", email="amiralivahedpour@gmail.com" } ]
 maintainers = [ { name="AV10010101", email="amiralivahedpour@gmail.com" } ]
 
-dependencies = ["numpy", "sqlite3"]
+dependencies = ["numpy"]
 
 [project.urls]
 Homepage      = "https://github.com/AmirAliV88/SQLite-py-view"
