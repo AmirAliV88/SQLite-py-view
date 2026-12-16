@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "SQLite_py_view"
+version = "1.0"
+description = "A tool for easy reading sqlite databases"
+requires-python = ">=3.9"
+readme = "README.md"
+
+license = "MIT"
+authors = [ { name="AV10010101", email="amiralivahedpour@gmail.com" } ]
+maintainers = [ { name="AV10010101", email="amiralivahedpour@gmail.com" } ]
+
+dependencies = ["numpy", "sqlite3"]
+
+[project.urls]
+Homepage      = "https://github.com/AmirAliV88/SQLite-py-view"
+Repository    = "https://github.com/AmirAliV88/SQLite-py-view"
+Issues        = "https://github.com/AmirAliV88/SQLite-py-view/issues"
+Changelog     = "https://github.com/AmirAliV88/SQLite-py-view/releases"
+
+[tool.setuptools]
+package-dir = { ""="src" }
+include-package-data = true
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["SQLite-py-view*"]
+
+
+
+#$? Powered By A∞
